@@ -4,6 +4,7 @@
 
 | 文件 | 版本 / 适用范围 | 用途 | 烧录偏移 |
 | --- | --- | --- | --- |
+| [ESP32-S3-Touch-LCD-1.85C_XiaoZhi_v2.2.6.bin](ESP32-S3-Touch-LCD-1.85C_XiaoZhi_v2.2.6.bin) | v2.2.6 / **仅适用于 V2 硬件**（ESP32-S3，16 MB Flash） | 小智 AI 语音助手 | `0x0` |
 | [ESP32-S3-Touch-LCD-1.85C_FactoryOnly_20261022.bin](ESP32-S3-Touch-LCD-1.85C_FactoryOnly_20261022.bin) | 2026-10-22；**仅适用于 V2 硬件** | 出厂测试固件；不适用于 V1 硬件 | `0x0` |
 | [ESP32-S3-Touch-LCD-1.85C_FactoryOnly_20250227.bin](ESP32-S3-Touch-LCD-1.85C_FactoryOnly_20250227.bin) | 2025-02-27；**仅适用于 V1 硬件** | 出厂测试固件 | `0x0` |
 | [dlna.bin](../Arduino/examples/DLNA/dlna.bin) | 历史版本；硬件适用范围及版本日期未记录 | 历史 DLNA 示例镜像 | `0x0` |
